@@ -2,6 +2,10 @@
 
 A full-stack web application for managing blood donors, requests, donations and appointments.
 
+# link
+
+https://blood-bank-client-three.vercel.app
+
 ## Project overview
 
 LifeDrop (aka BloodBank) helps users register as donors, search donors by blood group and location, create urgent blood requests, notify matching donors via email, and track donation history and appointments.
@@ -108,7 +112,7 @@ Open two PowerShell windows/tabs. In the first (server):
 
 ```powershell
 # from repo root
-cd "c:\Users\anjit\Desktop\Projects\blood bank project\BloodBank-client\server"
+cd bloodbank\server
 npm install
 # create your .env file (see variables above), then start
 npm start
@@ -117,7 +121,7 @@ npm start
 In the second (client):
 
 ```powershell
-cd "c:\Users\anjit\Desktop\Projects\blood bank project\BloodBank-client\client"
+cd bloodbank
 npm install
 npm run dev
 ```
